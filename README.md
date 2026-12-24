@@ -4,9 +4,9 @@
 
 Field notes on emerging on-chain markets — **Perp DEXs**, **tokenized RWAs**, and **prediction venues**. Live data, plain language, no paid promos.
 
-- **Data Archive & Snapshots:** [alpha-hub-radar](https://github.com/Saadat555/alpha-hub-radar)
-- **Daily Mobile Briefs (Telegram):** [t.me/AlphaHub01](https://t.me/AlphaHub01)
-- **Charts & Threads (Bluesky):** [bsky.app/profile/alphahub01.bsky.social](https://bsky.app/profile/alphahub01.bsky.social)
-- **Full Essays (Dev.to):** [dev.to/alphahub01](https://dev.to/alphahub01)
+- **Data Archive & Snapshots:** [alpha-hub-radar](https://github.com/alphahubdesk/alpha-hub-radar)
+- **Daily Mobile Briefs (Telegram):** [t.me/alphahubdesk](https://t.me/alphahubdesk)
+- **Charts & Threads (Bluesky):** [bsky.app/profile/alphahubdesk.bsky.social](https://bsky.app/profile/alphahubdesk.bsky.social)
+- **Full Essays (Dev.to):** [dev.to/alphahubdesk](https://dev.to/alphahubdesk)
 
 *Data sourced directly from DeFiLlama & Hyperliquid public APIs. Not financial advice.*
